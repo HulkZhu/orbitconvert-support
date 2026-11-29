@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OrbitConvert · Technical support</title>
-<link rel="icon" href="favicon.ico?v=3" sizes="32x32">
-<link rel="icon" href="favicon-32.png?v=3" type="image/png" sizes="32x32">
+<link rel="icon" href="favicon.ico?v=4" sizes="32x32">
+<link rel="icon" href="favicon-32.png?v=4" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="orbitconvert-icon.png">
 <style>* {box-sizing:border-box}
 :root {color-scheme:light dark;--bg:#fbfbfd;--text:#1d1d1f;--muted:#505058;--rule:#d6d6db;--link:#005fbd}
@@ -21,16 +21,17 @@ section{padding:24px 0;border-bottom:1px solid var(--rule)}section:last-child{bo
 footer{border-width:1px 0 0}footer p{padding:18px 0;font-size:13px}.language{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;border-inline-start:1px solid var(--rule);padding:0 9px 0 18px;height:36px;color:var(--text)}
 .language:hover{color:var(--link)}.language:focus-within{outline:2px solid var(--link);outline-offset:3px;border-radius:4px}
 .language select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:inherit}
+.overview{margin-inline-start:auto;color:var(--text);text-decoration:none}.overview:hover,.overview:focus-visible{color:var(--link);text-decoration:underline}
 </style>
 </head>
 <body>
-<header><div class="bar"><span class="brand"><img src="orbitconvert-icon.png" alt="">OrbitConvert</span><label class="language" title="Select language">
+<header><nav class="bar"><span class="brand"><img src="orbitconvert-icon.png" alt="">OrbitConvert</span><a class="overview" href="https://orbitconvert.tech/en.html">Overview</a><label class="language" title="Select language">
 <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h13M8.5 2v3M12.5 5c-1 5-4.5 9-9 12M5 8c1.2 3 3.5 5.3 6.3 7M13 21l4.5-11 4.5 11M15 17h5"/></svg>
 <svg aria-hidden="true" viewBox="0 0 12 8" width="12" height="8" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m1 1 5 5 5-5"/></svg>
 <select aria-label="Select language" onchange="location.assign(this.value)">
 <option lang="zh-CN" value="index.html">简体中文</option>
 <option lang="en" value="en.html" selected>English</option>
-</select></label></div></header>
+</select></label></nav></header>
 <main><h1>Technical support</h1>
 <section><h2>Contact support</h2><p>For help converting files or extracting archives, or to suggest a feature, email <a href="mailto:ZCH_dev@163.com">ZCH_dev@163.com</a>.</p><p>When reporting an issue, include your macOS and OrbitConvert versions, the original and target formats, and any error message.</p></section>
 <section><h2>Using OrbitConvert</h2><h3>How do I convert a file?</h3><p>Start dragging a file in Finder, hold Control + Option, then release it over the format you want on the wheel. To change the shortcut, open Settings → General.</p><h3>Where are my converted files?</h3><p>By default, converted files appear in the same folder as the original. To choose a different destination, open Settings → Advanced and change the output folder.</p></section></main>
